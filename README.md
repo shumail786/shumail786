@@ -22,6 +22,16 @@ Most recently I was Head of Web Development at Dingus & Zazzy, a Canadian compan
 | **Email and CRM** | HTML email, MJML, Klaviyo, HubSpot, ActiveCampaign |
 | **AI workflow** | Claude AI, to build WordPress and Shopify pages faster |
 
+## Selected work
+
+Client websites I have worked on:
+
+| Platform | Websites |
+| --- | --- |
+| **WordPress** | [Entrupy](https://entrupy.com), [Council of the Great Lakes Region](https://councilgreatlakesregion.org), [Peak Power](https://peakpowerenergy.com) |
+| **Webflow** | [Spiro.ai](https://spiro.ai), [Summit Foot + Ankle](https://summitfootankle.com) |
+| **Shopify** | [Spokane Exercise Equipment](https://spokaneexercise.com), [Polar Skis](https://polarskis.com), [Edi Eats](https://edieats.com) |
+
 ## Experience
 
 | Role | Company | Years |
